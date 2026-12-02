@@ -119,7 +119,7 @@ html_context = {
 # further.  For a list of options available for each theme, see the
 # documentation.
 #
-# html_theme_options = {}
+html_theme_options = {'canonical_url': 'https://docs.oxid-esales.com/eshop/de/latest/'}
 
 # Add any paths that contain custom themes here, relative to this directory.
 html_theme_path = ['_themes']
