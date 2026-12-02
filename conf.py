@@ -168,7 +168,10 @@ html_context = {
 # further.  For a list of options available for each theme, see the
 # documentation.
 #
-# html_theme_options = {}
+# Canonical URL: this branch is the current version, which is also served under /latest/.
+# Point every page to its /latest/ address so search engines treat /7.6/ and /latest/ as one page.
+# When a new version is released, set this branch to its own version URL instead.
+html_theme_options = {'canonical_url': 'https://docs.oxid-esales.com/eshop/en/latest/'}
 
 # Add any paths that contain custom themes here, relative to this directory.
 html_theme_path = ['_themes']
